@@ -24,7 +24,7 @@
 
 Hello! I'm Jennifer, a recent graduate from the University of Virginia. 
 
-When out and about on campus I was often pointed out by which of my three jobs at the time they recognize me from whether it’s “the computer game design TA who put my favorite game into the review”, “the Scholars’ Lab makerspace boss that designed a custom embroidery vector for me while operating a laser cutter and baking somebody’s clay dog”, or best yet: the literal face of the CS program brochure handed out to any and everyone at open house. 
+When out and about on campus I was often pointed out by which of my three jobs at the time they recognize me from whether it’s “the computer game design TA who put my favorite game into the review”, “the Scholars’ Lab makerspace boss that designed a custom embroidery vector for me while operating a laser cutter and baking somebody’s clay dog”, or best yet: the literal face of the CS program pamphlet handed out to any and everyone at open house. 
 
 Pretty big accomplishment for an applied statistics major.
 
